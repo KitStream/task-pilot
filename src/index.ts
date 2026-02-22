@@ -10,7 +10,7 @@ const fastify = Fastify({
 
 // Root route
 fastify.get('/', async () => {
-  return { status: 'ForgeAgent API is running' };
+  return { status: 'TaskPilot API is running' };
 });
 
 // Register routes
